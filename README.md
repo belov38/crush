@@ -483,7 +483,7 @@ We’d love to hear your thoughts on this project. Need help? We gotchu. You can
 
 ## License
 
-[FSL-1.1-MIT](https://github.com/charmbracelet/crush/raw/main/LICENSE)
+[FSL-1.1-MIT](https://raw.githubusercontent.com/charmbracelet/crush/refs/heads/main/LICENSE.md)
 
 ---
 
